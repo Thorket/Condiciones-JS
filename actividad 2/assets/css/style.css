@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sticker-container {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.sticker-container div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.sticker-img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+input[type="number"] {
+  width: 80px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
